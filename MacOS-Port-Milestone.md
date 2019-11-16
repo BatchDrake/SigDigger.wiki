@@ -15,7 +15,7 @@ In this task we simply run SigDigger with the same signal source both in GNU/Lin
 ## Fix warnings for clang
 (Self-descriptive)
 
-## Fix instalation directories
+## Fix installation directories
 SigDigger Makefile in MacOS does not install itself in any directory in the system $PATH. Fix this so SigDigger can be called from the command line.
 
 ## Implement audio preview
