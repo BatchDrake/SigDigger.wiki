@@ -1,6 +1,6 @@
 _**PLEASE NOTE:** This is still a tentative feature, and not even the workflow is defined yet. I'm still evaluating what is the best way (from UX perspective) to perform burst analysis and demodulation._
 
-The goal of the burst inspector feature is to isolate bursts on low duty cycle signals and leverage the global knowledge of the captured signal to perform deferred demodulation. This would allow manual demodulation, even for cases where the bust is so short that feedback synchronization blocks cannot sync to the signal.
+The goal of the burst inspector feature is to isolate bursts on low duty cycle signals and leverage the global knowledge of the captured signal to perform deferred demodulation. This would allow manual demodulation, even for cases where the burst is so short that feedback synchronization blocks cannot sync to the signal.
 
 # Task list
 - Create channel-based signal source.
