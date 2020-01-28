@@ -23,3 +23,8 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 ## Experimental features
 * Codec controls?
 * [TLE-based Doppler correction.](https://github.com/BatchDrake/SigDigger/issues/41) 
+
+## Nice to have features
+This section contains features that are essential to have in the app, but not a first priority to add in the 0.1 release:
+* Add the package to [Homebrew](https://brew.sh) so macOS users can easily install it without the need for downloading the image. Should investigate to see how easy and straightforward it is for GUI apps.
+* Add audio redirect so the sound can be forwarded to a virtual sound card, so digital mode decoding is possible (via other decoder apps)
