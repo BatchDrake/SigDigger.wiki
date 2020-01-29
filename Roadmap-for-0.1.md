@@ -6,7 +6,7 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 * [Panoramic spectrum view](https://github.com/BatchDrake/SigDigger/issues/32). ✅
 * General UI artwork and icon set by Shiki Owo.
 * Bandplan configuration. ✅
-* [Save demodulated audio to file](https://github.com/BatchDrake/SigDigger/issues/43) .
+* [Save demodulated audio to file](https://github.com/BatchDrake/SigDigger/issues/43). ✅
 * [Autodetect sample rate of I/Q files.](https://github.com/BatchDrake/SigDigger/issues/36) 
 * [Zoom / scrollbars in SymView.](https://github.com/BatchDrake/SigDigger/issues/34) 
 * [Time-domain view.](https://github.com/BatchDrake/SigDigger/issues/24) 
