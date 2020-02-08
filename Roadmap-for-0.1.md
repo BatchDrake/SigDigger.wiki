@@ -15,7 +15,7 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 * [Predefined SDR settings.](https://github.com/BatchDrake/SigDigger/issues/45) 
 
 ## Bugfixes
-* [Fix slow audio response to demod.](https://github.com/BatchDrake/SigDigger/issues/42) 
+* [Fix slow audio response to demod.](https://github.com/BatchDrake/SigDigger/issues/42) ✔️
 * [Fix inspector channel properties](https://github.com/BatchDrake/SigDigger/issues/31) 
 * [Turn gains into real numbers.](https://github.com/BatchDrake/SigDigger/issues/16) ✔️
 * Fix annoying analyzer error when central frequency is out of bounds.
