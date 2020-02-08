@@ -9,7 +9,7 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 * [Save demodulated audio to file](https://github.com/BatchDrake/SigDigger/issues/43). ✔️
 * [Autodetect sample rate of I/Q files.](https://github.com/BatchDrake/SigDigger/issues/36) ✔️
 * [Zoom / scrollbars in SymView.](https://github.com/BatchDrake/SigDigger/issues/34) 
-* [Time-domain view.](https://github.com/BatchDrake/SigDigger/issues/24) 
+* [Time-domain view.](https://github.com/BatchDrake/SigDigger/issues/24) ✔️
 * [Save SymView as picture data.](https://github.com/BatchDrake/SigDigger/issues/38) 
 * [Various](https://github.com/BatchDrake/SigDigger/issues/47)  [UX improvements](https://github.com/BatchDrake/SigDigger/issues/46) .
 * [Predefined SDR settings.](https://github.com/BatchDrake/SigDigger/issues/45) 
