@@ -11,7 +11,7 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 * [Zoom / scrollbars in SymView.](https://github.com/BatchDrake/SigDigger/issues/34) 
 * [Time-domain view.](https://github.com/BatchDrake/SigDigger/issues/24) ✔️
 * [Save SymView as picture data.](https://github.com/BatchDrake/SigDigger/issues/38) ✔️
-* [Various](https://github.com/BatchDrake/SigDigger/issues/47)  [UX improvements](https://github.com/BatchDrake/SigDigger/issues/46) .
+* [Various](https://github.com/BatchDrake/SigDigger/issues/47)  [UX improvements](https://github.com/BatchDrake/SigDigger/issues/46) ✔️ (mostly, improve unit selector)
 * [Predefined SDR settings.](https://github.com/BatchDrake/SigDigger/issues/45) ✔️
 
 ## Bugfixes
