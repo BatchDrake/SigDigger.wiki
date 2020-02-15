@@ -10,7 +10,7 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 * [Autodetect sample rate of I/Q files.](https://github.com/BatchDrake/SigDigger/issues/36) ✔️
 * [Zoom / scrollbars in SymView.](https://github.com/BatchDrake/SigDigger/issues/34) 
 * [Time-domain view.](https://github.com/BatchDrake/SigDigger/issues/24) ✔️
-* [Save SymView as picture data.](https://github.com/BatchDrake/SigDigger/issues/38) 
+* [Save SymView as picture data.](https://github.com/BatchDrake/SigDigger/issues/38) ✔️
 * [Various](https://github.com/BatchDrake/SigDigger/issues/47)  [UX improvements](https://github.com/BatchDrake/SigDigger/issues/46) .
 * [Predefined SDR settings.](https://github.com/BatchDrake/SigDigger/issues/45) ✔️
 
@@ -18,7 +18,7 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 * [Fix slow audio response to demod.](https://github.com/BatchDrake/SigDigger/issues/42) ✔️
 * [Fix inspector channel properties](https://github.com/BatchDrake/SigDigger/issues/31) 
 * [Turn gains into real numbers.](https://github.com/BatchDrake/SigDigger/issues/16) ✔️
-* Fix annoying analyzer error when central frequency is out of bounds.
+* Fix annoying analyzer error when central frequency is out of bounds. ✔️
 
 ## Experimental features
 * Codec controls?
