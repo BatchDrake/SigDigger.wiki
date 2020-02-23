@@ -13,6 +13,7 @@ SigDigger 0.1 must be the first usable release of SigDigger, aimed at productive
 * [Save SymView as picture data.](https://github.com/BatchDrake/SigDigger/issues/38) ✔️
 * [Various](https://github.com/BatchDrake/SigDigger/issues/47)  [UX improvements](https://github.com/BatchDrake/SigDigger/issues/46) ✔️
 * [Predefined SDR settings.](https://github.com/BatchDrake/SigDigger/issues/45) ✔️
+* Port the AudioPlayback implementation to portaudio, so it also runs on macOS
 
 ## Bugfixes
 * [Fix slow audio response to demod.](https://github.com/BatchDrake/SigDigger/issues/42) ✔️
