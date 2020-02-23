@@ -32,3 +32,4 @@ This section contains features that are essential to have in the app, but not a 
 
 # Roadmap + ideas for future
 * Having a squelch-controlled recording option, so users can record portions of the spectrum, only when a signal is present. This may need a proprietary file format, as this is different than a regular I/Q recording, because there need to be timestamps included in the recordings, to be able to distinguish the recording sections. I think generally it's good to have 2 options for our current I/Q recorder as well. One simple, and one with timestamps. We can get ideas from the file format of WinRadio Excalibur, Elad FDM-S2 and Perseus SDR.
+* Currently we only use the default audio output device. In future releases, it would be more preferable to show a list of existing output devices and let the user choose it. It actually solves the 2nd item from nice-to-have features (audio redirect)
